@@ -6,6 +6,7 @@ import {
   Tooltip, ResponsiveContainer, Legend, AreaChart, Area 
 } from 'recharts';
 import { Activity, Download, AlertTriangle, CheckCircle, Database } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 // 1. UNGA FIREBASE CONFIG-AH INGA MATHTHUNGAL
 const firebaseConfig = {
@@ -174,6 +175,7 @@ function App() {
         </div>
         
       </div>
+      <SpeedInsights />
     </div>
   );
 }
