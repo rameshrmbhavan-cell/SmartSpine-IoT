@@ -6,6 +6,7 @@ import {
   Tooltip, ResponsiveContainer, Legend, AreaChart, Area 
 } from 'recharts';
 import { Activity, Download, AlertTriangle, CheckCircle, Database } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 // 1. UNGA FIREBASE CONFIG-AH INGA MATHTHUNGAL
 const firebaseConfig = {
@@ -174,6 +175,7 @@ function App() {
         </div>
         
       </div>
+      <Analytics />
     </div>
   );
 }
